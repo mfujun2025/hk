@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>手机APN怎么设置？移动联通电信接入点名称对照 - 号卡·中国</title>
+<meta name="description" content="有信号却上不了网，多半是APN接入点配错或丢失。讲清三家接入点名称、安卓与iPhone设置路径，以及设完仍不通的排查顺序。">
+<meta name="keywords" content="APN,接入点名称,APN设置,cmnet,3gnet,ctnet,手机上网设置,上不了网">
+<link rel="canonical" href="https://xn--hlr9m.xn--fiqs8s/article/apnshezhi.html">
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "手机APN怎么设置？移动联通电信接入点名称对照",
+  "datePublished": "2026-12-27",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type": "Organization", "name": "号卡·中国"}
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="../index.html"><span class="logo-mark">号</span>号卡<span class="cn">·中国</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="index.html">选卡攻略</a>
+      <a href="xiehaozhuanyun.html">携号转网</a>
+      <a href="bikeng.html">避坑指南</a>
+    </nav>
+    <button class="nav-toggle" aria-label="菜单">☰</button>
+  </div>
+</header>
+
+<main class="article-main">
+  <p class="crumbs"><a href="../index.html">首页</a> / <a href="index.html">选卡攻略</a> / 避坑</p>
+  <div class="article-card">
+    <h1>手机APN怎么设置？移动联通电信接入点名称对照</h1>
+    <div class="article-meta"><span>号卡·中国</span><span>2026-12-27</span><span>阅读约 5 分钟</span></div>
+
+    <div class="article-body">
+      <p>手机有信号、流量也开着，网页却打不开，问题常出在 APN（接入点名称）上。它是手机接入运营商数据网络时必需报出的"门牌号"，配错或被清掉，数据就走不通。</p>
+
+      <h2>一、APN 是什么，什么时候才需要手动改</h2>
+      <p>插卡后，接入点一般由 SIM 卡和运营商配置自动下发，不必动它。真正要手动设置的情况就那么几种：换了新卡却没自动配置成功、还原网络设置或刷机把配置清掉了、双卡手机数据卡选错、物联卡要用专用接入点、彩信参数丢失。</p>
+      <p>移动官方排障页给的顺序是：先确认 APN 是 cmnet；不行就试一键还原，安卓在接入点名称里点菜单"重置为默认"；还不行换机换卡，判断问题出在卡还是手机。</p>
+
+      <p>三家常用的上网接入点如下：</p>
+      <table>
+        <tr><th>运营商</th><th>上网接入点</th><th>说明</th></tr>
+        <tr><td>中国移动</td><td>cmnet</td><td>cmwap 是早年网关，现主要留给彩信</td></tr>
+        <tr><td>中国联通</td><td>3gnet</td><td>3G/4G/5G 通用，部分套餐另有 wonet</td></tr>
+        <tr><td>中国电信</td><td>ctnet</td><td>新建时用户名 ctnet@mycdma.cn、密码 vnet.mobi</td></tr>
+      </table>
+      <p>名称栏自己起名即可，要紧的是 APN 栏，大小写错一个字符都连不上；电信的账号密码出自其官方漫游说明，其余留空。</p>
+
+      <h2>二、安卓和 iPhone 的设置路径不一样</h2>
+      <p>安卓：设置 → 移动网络 → 选对应 SIM 卡 → 接入点名称 → 新建，只填名称与 APN，其余保持默认；鸿蒙的官方指引也是这条路径，选 CMNET 即可。iPhone 国内三大运营商的参数由运营商配置包控制，多数机型看不到 APN 菜单，移动官方写明 iOS 7 及以上"无须设置"；真遇到断网，先还原网络设置——代价是已存的 WiFi 密码要重连。</p>
+
+      <h2>三、设完还是不通，按顺序查</h2>
+      <p>① 双卡手机确认数据卡选的是这张卡；② 看移动数据开关、是否欠费停机；③ 境外使用要有数据漫游；④ 关掉 WiFi 再测，别让 WiFi 掩盖问题；⑤ 还不行就换机换卡，具体见<a href="meixinhao.html">手机卡没信号的排查</a>。</p>
+      <p>还有个容易忽略的点：部分定向免流对接入点有要求。联通阿里宝卡说明写明"未使用 3GNET 接入点访问"不免流，WAP 接入部分情况下无法免流；电信也提醒 CTWAP 预置了代理，带代理上网会影响网页加载。物联卡更认专用接入点，见<a href="wulianwang.html">物联卡与正规卡的区别</a>。</p>
+
+      <h2>四、常见问题（FAQ）</h2>
+      <h3>Q1：改了接入点会影响网速吗？</h3>
+      <p>不会。它只决定能不能连通，快慢取决于信号、基站负载和套餐速率档位。</p>
+      <h3>Q2：能把默认接入点删掉吗？</h3>
+      <p>不建议。删了可能连自动配置一并丢失，出问题先"重置为默认"，别乱删乱建。</p>
+      <h3>Q3：改完要重启手机吗？</h3>
+      <p>多数机型切换即生效；不生效开关一次飞行模式，仍不行再看激活环节<a href="jihuo.html">激活后不能用怎么处理</a>。</p>
+
+      <p>一句话：能上网就别动它，上不了网按接入点、双卡、欠费、换机换卡四步查。</p>
+    </div>
+
+    <div class="article-nav">
+      <a href="daishoufei.html"><span class="dir">上一篇</span>账单里的代收费是什么？和增值业务费的区别与退订方法</a>
+      <a href="zhuxiao.html"><span class="dir">下一篇</span>流量卡怎么注销？手机卡注销流程与注意事项</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span class="ft-logo">号卡·中国</span>
+    <span>友情链接：<a href="https://400.xn--fiqs8s" target="_blank" rel="noopener">400电话官方办理中心</a></span>
+    <span>© 2026 号卡.中国 版权所有 · <a href="../sitemap.xml">网站地图</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
